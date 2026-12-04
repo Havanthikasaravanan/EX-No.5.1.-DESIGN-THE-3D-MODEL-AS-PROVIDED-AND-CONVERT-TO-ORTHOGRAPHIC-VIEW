@@ -44,10 +44,7 @@ Switch to drawing mode from design mode
 2. Select the projected view to generate orthographic projections
 
 
-## OUTPUT
-
-
-
+## OUTPUT:
 <img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/59683f47-df34-4229-a925-c71fd944c362" />
 
 
