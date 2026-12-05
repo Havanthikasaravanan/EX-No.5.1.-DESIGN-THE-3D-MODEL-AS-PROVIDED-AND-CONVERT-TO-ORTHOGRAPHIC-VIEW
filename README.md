@@ -16,9 +16,8 @@ To create orthographic view of given 3D model
 Open Fusion 360 and select file and click new file
 1. draw a rectangle with some size.
 2. draw a line.
-   
-    
-<img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/c126b0c6-c705-4dc1-9844-2a7e7785cb5f" />
+
+   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3b57c4c3-70b7-485b-9903-d04124d56fbf" />
 
 ### STEP-2:
 Select sketch option and choose create sketch
@@ -28,7 +27,7 @@ Select sketch option and choose create sketch
 2. Apply finish sketch
    
 
-<img width="1920" height="1080" alt="Screenshot (71)" src="https://github.com/user-attachments/assets/1c39bd32-dddd-40cc-a6dc-93df6d8e672a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad5346f3-113e-4fd4-8821-588cadbf9dfa" />
 
 ### STEP-4:
  Use the extrude option to convert the 2D to 3D.
@@ -37,15 +36,16 @@ Select sketch option and choose create sketch
 Switch to drawing mode from design mode 
 
 
- <img width="1920" height="1080" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/b6b2ca47-afc7-46ac-adcf-0c7acfb9b4b7" />
-         
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fd2b82c6-b5e1-4a87-bbf7-b3cec3347c34" />
+
 ### STEP-6:
 1. Select the base view and position the model to project from base view 
 2. Select the projected view to generate orthographic projections
 
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/59683f47-df34-4229-a925-c71fd944c362" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb7ed8df-8c42-4e42-8cfa-abfe27d564ce" />
 
 
 ## RESULT:
